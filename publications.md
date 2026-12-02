@@ -18,6 +18,10 @@ title: Publications
 
 ## Conference Paper
 
+- UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation<br>
+*41th Annual AAAI Conference on Artificial Intelligence (AAAI 2027), **CCF A*** <br>
+Zixun Jiao, **Tianqi Shen**, Fuqing Duan, Ning An <br>
+
 - [Towards Understanding the Power and Limits of the Muon Optimizer: A River-Valley Perspective](https://arxiv.org/abs/2606.21514)<br>
 *40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), **Poster**, **CCF A*** <br>
 **Tianqi Shen**, Runze Shi, Jinji Yang, Jianhao Ma, Jiaye Teng, Ziye Ma <br>

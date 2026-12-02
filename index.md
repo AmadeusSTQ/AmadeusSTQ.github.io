@@ -10,6 +10,7 @@ layout: page
 
 <br>I am a third-year Ph.D. student in the [MOFA Lab](https://gavenma.github.io/mofa/) in the Department of Computer Science at the City University of Hong Kong (CityUHK), advised by [Ziye Ma](https://gavenma.github.io/).
 I am supported by a Postgraduate Studentship (Presidential Assistant Professors Scheme).
+Here is [my CV](/files/TIANQI_CV.pdf).
 
 <br>I welcome academic discussions and potential collaborations. Feel free to contact me at **tianqshen5-c [at] my.cityu.edu.hk**.
 
@@ -36,6 +37,7 @@ I am supported by a Postgraduate Studentship (Presidential Assistant Professors 
 
 ## News and Updates
 
+- **Dec 2026:** Our paper on unified hand-to-robot dexterous manipulation was accepted to *AAAI 2027* (link coming soon).
 - **Sep 2026:** Our paper on a river-valley perspective for landscape analysis of the Muon optimizer was accepted to *NeurIPS 2026* and selected for a poster presentation. ([link](https://arxiv.org/abs/2606.21514))
 - **Aug 2026:** I received CityUHK’s [Outstanding Academic Performance Award for Research Degree Students (non-local UGC-funded students)](https://scholars.cityu.edu.hk/en/prizes/outstanding-academic-performance-award-for-research-degree-studen-2191/).
 - **Jul 2026:** One patent was granted. ([link](https://patents.google.com/patent/CN116841317B/en))

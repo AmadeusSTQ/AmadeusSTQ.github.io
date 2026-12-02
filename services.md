@@ -13,7 +13,8 @@ title: Services
 
 ### Reviewing
 
-- **Journals:** Open to invitations.
+- **Journals:**
+  - TMLR
 - **Conferences:**
   - AAAI Conference on Artificial Intelligence (AAAI)
 

@@ -32,3 +32,4 @@ title: Services
 - **Spring 2025:** Teaching Assistant, CityUHK CS5489 — *Machine Learning: Algorithms and Applications*
 - **Fall 2025:** Teaching Assistant, CityUHK GE1362 — *Exploring Generative AI in Practice*
 - **Spring 2026:** Teaching Assistant, CityUHK CS4489 — *Optimization Foundations for AI Training*
+- **Fall 2026:** Teaching Assistant, CityUHK CS5489 — *Machine Learning: Algorithms and Applications*

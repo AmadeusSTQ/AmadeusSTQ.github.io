@@ -36,7 +36,8 @@ Here is [my CV](/files/TIANQI_CV.pdf).
 ---
 
 ## News and Updates
-
+- **Dec 2026:** Our paper on a lag–noise trade-off perspective for understanding weight averaging in LLM training for post-training quantization was accepted to *ICLR 2027* (link coming soon).
+- **Dec 2026:** Our paper on task-oriented scene graph learning for embodied planning was accepted to *ICLR 2027* (link coming soon).
 - **Dec 2026:** Our paper on unified hand-to-robot dexterous manipulation was accepted to *AAAI 2027* (link coming soon).
 - **Sep 2026:** Our paper on a river-valley perspective for landscape analysis of the Muon optimizer was accepted to *NeurIPS 2026* and selected for a poster presentation. ([link](https://arxiv.org/abs/2606.21514))
 - **Aug 2026:** I received CityUHK’s [Outstanding Academic Performance Award for Research Degree Students (non-local UGC-funded students)](https://scholars.cityu.edu.hk/en/prizes/outstanding-academic-performance-award-for-research-degree-studen-2191/).

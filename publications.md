@@ -18,6 +18,14 @@ title: Publications
 
 ## Conference Paper
 
+- Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization<br>
+*15th International Conference on Learning Representations (ICLR 2027), **CCF A*** <br>
+Hanzhang Wang, **Tianqi Shen**, Zonglin Liu, Junze He, Difan Zou, Ziye Ma <br>
+
+- TaoGraph: Task-Oriented Scene Graph Learning for Embodied Planning<br>
+*15th International Conference on Learning Representations (ICLR 2027), **CCF A*** <br>
+Songyang He, **Tianqi Shen**, Shangqing Yang, Fuqing Duan, Ning An <br>
+
 - UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation<br>
 *41th Annual AAAI Conference on Artificial Intelligence (AAAI 2027), **CCF A*** <br>
 Zixun Jiao, **Tianqi Shen**, Fuqing Duan, Ning An <br>

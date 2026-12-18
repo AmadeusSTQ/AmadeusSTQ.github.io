@@ -18,11 +18,11 @@ title: Publications
 
 ## Conference Paper
 
-- Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization<br>
+- [Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization](https://openreview.net/forum?id=GYZUysAiKG)<br>
 *15th International Conference on Learning Representations (ICLR 2027), **CCF A*** <br>
 Hanzhang Wang, **Tianqi Shen**, Zonglin Liu, Junze He, Difan Zou, Ziye Ma <br>
 
-- TaoGraph: Task-Oriented Scene Graph Learning for Embodied Planning<br>
+- [TaoGraph: Task-Oriented Scene Graph Learning for Embodied Planning](https://openreview.net/forum?id=05lGoopIpp)<br>
 *15th International Conference on Learning Representations (ICLR 2027), **CCF A*** <br>
 Songyang He, **Tianqi Shen**, Shangqing Yang, Fuqing Duan, Ning An <br>
 
@@ -41,9 +41,6 @@ Zixun Jiao, **Tianqi Shen**, Fuqing Duan, Ning An <br>
 ---
 
 ## Arxiv Preprint
-
-- [Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization](https://arxiv.org/abs/2610.05329)<br>
-Hanzhang Wang, **Tianqi Shen**, Zonglin Liu, Junze He, Difan Zou, Ziye Ma* <br>
 
 - [Escaping Local Minima Provably in Non-convex Matrix Sensing: A Deterministic Framework via Simulated Lifting](https://arxiv.org/abs/2602.05887)<br>
 **Tianqi Shen**, Jinji Yang, Junze He~, Kunhan Gao~, Zeyu Zheng, Ziye Ma* <br>

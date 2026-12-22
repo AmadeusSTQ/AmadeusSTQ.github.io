@@ -26,7 +26,7 @@ Hanzhang Wang, **Tianqi Shen**, Zonglin Liu, Junze He, Difan Zou, Ziye Ma <br>
 *15th International Conference on Learning Representations (ICLR 2027), **CCF A*** <br>
 Songyang He, **Tianqi Shen**, Shangqing Yang, Fuqing Duan, Ning An <br>
 
-- UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation<br>
+- [UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation](https://arxiv.org/abs/2612.30212)<br>
 *41th Annual AAAI Conference on Artificial Intelligence (AAAI 2027), **CCF A*** <br>
 Zixun Jiao, **Tianqi Shen**, Fuqing Duan, Ning An <br>
 
